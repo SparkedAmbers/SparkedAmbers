@@ -1,70 +1,58 @@
 # Amber Vanlangen | SparkedAmbers
 
-**Independent AI-assisted software developer · Local-first technology · Educational software · Digital autonomy**
+**Independent AI-assisted software developer · Local-first technology researcher · Educational technology creator**
 
-I develop practical software around problems I encounter in everyday life: access to information, affordable computing, privacy, learning and the ability of ordinary people to build their own tools. My approach combines product design, requirements engineering, AI-assisted implementation, technical integration, testing and iterative development.
+I develop practical software for information management, education and digital autonomy. I define problems, requirements, privacy boundaries and evaluation criteria, and use AI coding assistants to implement, iterate and test solutions. My portfolio includes working prototypes, deployed educational resources and experimental integrations.
 
-## Development principles
+## Sovereign AI Commons
 
-- Access without dependency
-- Innovation without exploitation
-- Education without surveillance
-- Privacy without privilege
-- Sovereignty without exclusion
+My research direction is to investigate how individually owned computing infrastructure can support local inference, private retrieval, tool-using agents and interoperable applications. I aim to evaluate retrieval accuracy, resource use, reliability and practical hardware requirements, and document reproducible configurations. Completing RecordStrand is a primary proposed implementation; integrated local-model evaluation remains future work.
 
-## Selected work
+## Featured projects
 
-| Project | Development status | Focus |
-| --- | --- | --- |
-| Mustard Seed Creativity | Implemented educational software; ongoing development | Lightweight interactive learning |
-| RecordStrand (formerly CaseWeave) | Private working prototype; ongoing development | Local-first research and evidence organization |
-| Specialized evidence-retrieval assistant | Private operational prototype | Model Context Protocol (MCP) and structured retrieval |
-| Fieldwatch derivative | Unofficial experimental Android builds | Offline operation and privacy controls |
-| Family Rights Ledger | Public-interest web project with documented deployment | Accessible information and public education |
-| Live Audio Room | Experimental test bench | Accessible audio communication and recovery |
+### RecordStrand — local-first information management
 
-### Educational software — Mustard Seed Creativity
+A Python/SQLite single-user workspace with a loopback browser interface, source search, linked matters, revision history, intake hashes and offline citation extraction. The review build imports prepared transcripts; separate development components explore offline transcription using Whisper.cpp and FFmpeg. Development has progressed through versions 0.1–0.7 and an integration review build.
 
-A collection of browser-based educational games and creative tools developed with HTML, CSS and JavaScript. A December 2026 inventory documented 34 games, including programming, mathematics, literacy, financial literacy, history and language learning. Examples include Robot Lab, Launch Lab, Market Day and Westward Wagon.
+**Status:** working prototype. December 18 development review recorded 54 passing tests and a browser smoke test with optional dependencies, and 41 passing tests on a scratch copy of 0.7 after supplying a synthetic acquisition manifest. Windows installation and real-world retrieval quality remain unverified.
 
-Design priorities include lightweight deployment, touch and keyboard accessibility, local storage, and avoiding unnecessary accounts and tracking. Development and testing continue; not every feature has been independently validated.
+### Evidence MCP and read-only bridge
 
-[Educational games deployment](https://mustardseedandvine.statichost.page/learning-garden/games/)
+An original 21-tool MCP implementation and a separate 42-tool review package for source search, citation resolution, hash comparison and coverage reporting. Historical R3.1 evaluation recorded 89 store-location checks and 15 failure-injection checks. The bridge excludes write actions; the underlying evidence server can create derived outputs. Cloud-connected clients may receive tool responses. The latest committed branch was not functionally retested in that review.
 
-This work is associated with the Learning Garden educational ministry of Mustard Seed and Vine. It is presented here as evidence of my development contributions, not as a claim of personal ownership of ministry assets.
+### Mustard Seed Creativity — educational software
 
-### RecordStrand
+A collection of 34 browser-based educational games documented in the deployed catalog, built with HTML, CSS and JavaScript through AI-assisted development. Examples include Robot Lab, Launch Lab, Market Day, Westward Wagon and Code Quest. Designed for offline-capable learning and browser-local progress. Browser speech voices may use vendor services; comprehensive play-testing and accessibility evaluation remain outstanding.
 
-A private, local-first research and evidence-management prototype developed through iterative versions. Documented components include Python and SQLite, document intake, search, timelines, source provenance, file hashing, metadata extraction, audio transcription workflows and backup mechanisms.
+[Explore the games](https://mustardseedandvine.statichost.page/learning-garden/games/)
 
-A demonstration was developed using fictional documents and synthetic transcripts rather than confidential records. The project remains under development; historical test records do not constitute independent validation of every integration.
+This work is associated with the Learning Garden educational ministry of Mustard Seed and Vine and is presented as evidence of my development contributions, not a claim of personal ownership of ministry assets.
 
-### Specialized retrieval and AI integration
+### Local Catalog — read-only inventory browser
 
-A private evidence-retrieval prototype uses Model Context Protocol (MCP) to expose structured research tools to AI assistants. A prior technical inventory documented 21 tools and a successful tool call. The work explores how specialized interfaces can make information more accessible without requiring users to manually navigate large document collections.
+Searchable SQLite inventory of exported file listings, without modifying the underlying files. Four tests passed in the December 18 review using fictional data.
 
-### Fieldwatch — unofficial derivative development
+### Additional projects
 
-I have directed AI-assisted modifications to the existing [Fieldwatch project by OffGridPete](https://github.com/OffGridPete/Fieldwatch), exploring offline operation, privacy-oriented defaults, selective exports and local mapping. Historical development records describe modified Android builds and map-related testing. Further security integrations remain experimental.
+| Project | Scope and current status |
+|---|---|
+| Fieldwatch modifications | Experimental patch series for [Off Grid Pete LLC's MIT-licensed Fieldwatch](https://github.com/OffGridPete/Fieldwatch). Five patch reconstructions passed; Android runtime not verified. Not an official upstream release. |
+| Android Report Check | Offline report parser; synthetic Java parser checks passed. Android build and UI not verified. |
+| [Family Rights Ledger](https://familyrightsledger.org/) | Public-interest educational website with structured jurisdiction pages; home page documented, worker functionality not verified in the latest review. |
+| Live Audio Room | Experimental audio communication and recovery test bench; end-to-end validation pending. |
 
-I am not the original author of Fieldwatch. Upstream code, branding and rights remain attributable to their respective owners. My modifications are not an official upstream release.
+## Research and evaluation practices
 
-### Family Rights Ledger
+I use synthetic fixtures for public demonstrations, staged copies for testing, explicit source provenance and cross-model AI-assisted review. I distinguish implemented features from proposed research and document failed checks and limitations. Reported results above are from development review records, not independent human peer review. The December 18 review used Python 3.13 and Node 22 rather than the documented 3.12/24 environment.
 
-A public-interest web project designed to make complex institutional information and educational resources easier to navigate. Development included structured jurisdiction pages, static-site generation and deployment.
+## Guiding principles
 
-[Family Rights Ledger](https://familyrightsledger.org/)
-
-### Experimental research
-
-My ongoing investigations include local AI inference, model and hardware compatibility, MCP interoperability, local speech transcription with Whisper.cpp and FFmpeg, and audio communication prototypes. These investigations are distinct from completed products.
-
-## Current research direction
-
-I am interested in making independently controlled AI and software creation practical for people without expensive infrastructure or conventional technical backgrounds. Working with limited computing resources has motivated my interest in reproducible local AI configurations, accessible installation workflows, transparent limitations and privacy-preserving educational tools.
-
-## Portfolio scope
-
-This is a descriptive portfolio, not a release of private project source code. Development status is based on project records and prior testing; not all historical tests have been independently reproduced. Public deployment links may change. Confidential datasets, personal records and unpublished source code are intentionally excluded.
+- Access without dependency.
+- Innovation without exploitation.
+- Education without surveillance.
+- Privacy without privilege.
+- Sovereignty without exclusion.
 
 [LinkedIn](https://www.linkedin.com/in/nachocuppatea)
+
+This portfolio does not release underlying proprietary application source or change project licensing. Confidential datasets and personal records are intentionally excluded.
