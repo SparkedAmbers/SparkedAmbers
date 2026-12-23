@@ -6,6 +6,8 @@ I develop practical software for information management, education and digital a
 
 ## Sovereign AI Commons
 
+[**Explore the research agenda**](projects/sovereign-ai-commons.md)
+
 My research direction is to investigate how individually owned computing infrastructure can support local inference, private retrieval, tool-using agents and interoperable applications. I aim to evaluate retrieval accuracy, resource use, reliability and practical hardware requirements, and document reproducible configurations. Completing RecordStrand and evaluating local-model integration are central research objectives.
 
 ## Project demonstrations
@@ -46,6 +48,8 @@ An original 21-tool MCP implementation and a separate 42-tool review package for
 
 ### Mustard Seed Creativity — educational software
 
+[Project showcase](projects/educational-games.md)
+
 A collection of 34 browser-based educational games documented in the deployed catalog, built with HTML, CSS and JavaScript through AI-assisted development. Examples include Robot Lab, Launch Lab, Market Day, Westward Wagon and Code Quest. Designed for offline-capable learning and browser-local progress. Browser speech voices may use vendor services.
 
 [Explore the games](https://mustardseedandvine.statichost.page/learning-garden/games/)
@@ -54,15 +58,17 @@ This work is associated with the Learning Garden educational ministry of Mustard
 
 ### Local Catalog — read-only inventory browser
 
+[Project showcase](projects/local-catalog.md)
+
 Searchable SQLite inventory of exported file listings, without modifying the underlying files. Four tests passed in the December 18 review using fictional data.
 
 ### Additional projects
 
 | Project | Scope and current status |
 |---|---|
-| Fieldwatch modifications | Experimental patch series for [Off Grid Pete LLC's MIT-licensed Fieldwatch](https://github.com/OffGridPete/Fieldwatch). Five patch reconstructions passed. Not an official upstream release. |
-| Android Report Check | Offline report parser; synthetic Java parser checks passed. |
-| [Family Rights Ledger](https://familyrightsledger.org/) | Public-interest educational website with structured jurisdiction pages, static-site development and accessible research resources. |
+| [Fieldwatch modifications](projects/fieldwatch.md) | Experimental patch series for [Off Grid Pete LLC's MIT-licensed Fieldwatch](https://github.com/OffGridPete/Fieldwatch). Five patch reconstructions passed. Not an official upstream release. |
+| [Android Report Check](projects/android-report-check.md) | Offline report parser; synthetic Java parser checks passed. |
+| [Family Rights Ledger](projects/family-rights-ledger.md) | Public-interest educational website with structured jurisdiction pages, static-site development and accessible research resources. |
 | Live Audio Room | Experimental audio communication and recovery test bench. |
 
 ## Research and evaluation practices
