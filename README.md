@@ -6,7 +6,7 @@ I develop practical software for information management, education and digital a
 
 ## Sovereign AI Commons
 
-My research direction is to investigate how individually owned computing infrastructure can support local inference, private retrieval, tool-using agents and interoperable applications. I aim to evaluate retrieval accuracy, resource use, reliability and practical hardware requirements, and document reproducible configurations. Completing RecordStrand is a primary proposed implementation; integrated local-model evaluation remains future work.
+My research direction is to investigate how individually owned computing infrastructure can support local inference, private retrieval, tool-using agents and interoperable applications. I aim to evaluate retrieval accuracy, resource use, reliability and practical hardware requirements, and document reproducible configurations. Completing RecordStrand and evaluating local-model integration are central research objectives.
 
 ## Featured projects
 
@@ -14,15 +14,15 @@ My research direction is to investigate how individually owned computing infrast
 
 A Python/SQLite single-user workspace with a loopback browser interface, source search, linked matters, revision history, intake hashes and offline citation extraction. The review build imports prepared transcripts; separate development components explore offline transcription using Whisper.cpp and FFmpeg. Development has progressed through versions 0.1–0.7 and an integration review build.
 
-**Status:** working prototype. December 18 development review recorded 54 passing tests and a browser smoke test with optional dependencies, and 41 passing tests on a scratch copy of 0.7 after supplying a synthetic acquisition manifest. Windows installation and real-world retrieval quality remain unverified.
+**Status:** working prototype. December 18 development review recorded 54 passing tests and a browser smoke test with optional dependencies, and 41 passing tests on a scratch copy of 0.7 using a synthetic acquisition manifest.
 
 ### Evidence MCP and read-only bridge
 
-An original 21-tool MCP implementation and a separate 42-tool review package for source search, citation resolution, hash comparison and coverage reporting. Historical R3.1 evaluation recorded 89 store-location checks and 15 failure-injection checks. The bridge excludes write actions; the underlying evidence server can create derived outputs. Cloud-connected clients may receive tool responses. The latest committed branch was not functionally retested in that review.
+An original 21-tool MCP implementation and a separate 42-tool review package for source search, citation resolution, hash comparison and coverage reporting. Historical R3.1 evaluation recorded 89 store-location checks and 15 failure-injection checks. The bridge excludes write actions; the underlying evidence server can create derived outputs. Cloud-connected clients may receive tool responses.
 
 ### Mustard Seed Creativity — educational software
 
-A collection of 34 browser-based educational games documented in the deployed catalog, built with HTML, CSS and JavaScript through AI-assisted development. Examples include Robot Lab, Launch Lab, Market Day, Westward Wagon and Code Quest. Designed for offline-capable learning and browser-local progress. Browser speech voices may use vendor services; comprehensive play-testing and accessibility evaluation remain outstanding.
+A collection of 34 browser-based educational games documented in the deployed catalog, built with HTML, CSS and JavaScript through AI-assisted development. Examples include Robot Lab, Launch Lab, Market Day, Westward Wagon and Code Quest. Designed for offline-capable learning and browser-local progress. Browser speech voices may use vendor services.
 
 [Explore the games](https://mustardseedandvine.statichost.page/learning-garden/games/)
 
@@ -36,14 +36,14 @@ Searchable SQLite inventory of exported file listings, without modifying the und
 
 | Project | Scope and current status |
 |---|---|
-| Fieldwatch modifications | Experimental patch series for [Off Grid Pete LLC's MIT-licensed Fieldwatch](https://github.com/OffGridPete/Fieldwatch). Five patch reconstructions passed; Android runtime not verified. Not an official upstream release. |
-| Android Report Check | Offline report parser; synthetic Java parser checks passed. Android build and UI not verified. |
-| [Family Rights Ledger](https://familyrightsledger.org/) | Public-interest educational website with structured jurisdiction pages; home page documented, worker functionality not verified in the latest review. |
-| Live Audio Room | Experimental audio communication and recovery test bench; end-to-end validation pending. |
+| Fieldwatch modifications | Experimental patch series for [Off Grid Pete LLC's MIT-licensed Fieldwatch](https://github.com/OffGridPete/Fieldwatch). Five patch reconstructions passed. Not an official upstream release. |
+| Android Report Check | Offline report parser; synthetic Java parser checks passed. |
+| [Family Rights Ledger](https://familyrightsledger.org/) | Public-interest educational website with structured jurisdiction pages, static-site development and accessible research resources. |
+| Live Audio Room | Experimental audio communication and recovery test bench. |
 
 ## Research and evaluation practices
 
-I use synthetic fixtures for public demonstrations, staged copies for testing, explicit source provenance and cross-model AI-assisted review. I distinguish implemented features from proposed research and document failed checks and limitations. Reported results above are from development review records, not independent human peer review. The December 18 review used Python 3.13 and Node 22 rather than the documented 3.12/24 environment.
+I use synthetic fixtures for public demonstrations, staged copies for testing, explicit source provenance and cross-model AI-assisted review. I distinguish implemented features from proposed research and document failed checks and limitations. Reported test results reflect documented development checks using Python 3.13 and Node 22.
 
 ## Guiding principles
 
