@@ -16,21 +16,21 @@ My research direction is to investigate how individually owned computing infrast
 
 [**Launch interactive RecordStrand demo**](https://sparkedambers.github.io/SparkedAmbers/RecordStrand_Demo%284%29.html) — browser-based demonstration using fictional records and simulated audio; no installation required.
 
-![RecordStrand matter organization](recordstrand_02_matter_added%282%29.png)
+![RecordStrand workspace showing the fictional DEMO-A matter, Sample delivery, and the matter connection view](recordstrand_02_matter_added%282%29.png)
 
-*Working local-first research workspace demonstrating matter organization using fictional records.* [Project showcase](projects/recordstrand.md)
+*Working local-first research workspace demonstrating matter organization using fictional records.* [Open the full-size screenshot](recordstrand_02_matter_added%282%29.png). [Project showcase](projects/recordstrand.md)
 
 ### Code Quest
 
-![Code Quest start screen](public_mustard_site_03_code_quest_start%282%29.jpg)
+![Code Quest start screen with avatar choices and a first-name field for adding a coder](public_mustard_site_03_code_quest_start%282%29.jpg)
 
-*Programming education application from the Mustard Seed Creativity collection.* [Explore the games](https://mustardseedandvine.statichost.page/learning-garden/games/)
+*Programming education application from the Mustard Seed Creativity collection.* [Open the full-size screenshot](public_mustard_site_03_code_quest_start%282%29.jpg). [Explore the games](https://mustardseedandvine.statichost.page/learning-garden/games/)
 
 ### Local Catalog
 
-![Local Catalog search results](local_catalog_01_search_two_matches%282%29.png)
+![Local Catalog search for draft.pdf showing two fictional matches, in C:\Samples and D:\Copies, without opening or changing files](local_catalog_01_search_two_matches%282%29.png)
 
-*Read-only SQLite inventory browser demonstrating search using synthetic test data.*
+*Read-only SQLite inventory browser demonstrating search using synthetic test data.* [Open the full-size screenshot](local_catalog_01_search_two_matches%282%29.png).
 
 ## Featured projects
 
