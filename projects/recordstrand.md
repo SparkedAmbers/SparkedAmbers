@@ -1,5 +1,9 @@
 # RecordStrand
 
+[**Launch the interactive browser demonstration**](https://sparkedambers.github.io/SparkedAmbers/RecordStrand_Demo%284%29.html)
+
+The demonstration uses fictional records and simulated audio, requires no installation, and is separate from the private desktop application.
+
 [Back to portfolio](../README.md)
 
 ## Purpose
