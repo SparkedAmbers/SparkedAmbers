@@ -31,7 +31,7 @@ blockquote{border-color:#a23e31;background:#fbf0e8}
     <button class="board-event" id="board-timeline">Compare in timeline <span aria-hidden="true">↗</span></button>
   </section>
 </header>
-<main id="workspace"><h2>Explore the fictional records</h2>
+<main id="workspace"><nav aria-label="Portfolio"><a href="https://github.com/SparkedAmbers">Back to portfolio</a><a href="https://github.com/SparkedAmbers/SparkedAmbers/blob/main/projects/recordstrand.md">RecordStrand project details</a></nav><h2>Explore the fictional records</h2>
 <p>Use the same fictional records to explore a project history, check what supports a claim, or review a recorded call.</p>
 <nav aria-label="Demo tasks"><button id="go-timeline">Review a timeline</button><button id="go-evidence">Trace a source</button><button id="go-audio">Check an audio transcript</button></nav>
 <p id="task" aria-live="polite">The sample workspace contains 84 documents and one simulated recording. Search freely or choose a task above.</p>
@@ -47,9 +47,14 @@ const el=(tag,value)=>{const node=document.createElement(tag);node.textContent=v
 let view='records',selected=null;
 function render(){
  const words=get('query').value.toLowerCase().trim().split(/\s+/).filter(Boolean);
- const matches=records.filter(r=>(view!=='timeline'||r.key)&&words.every(w=>Object.values(r).join(' ').toLowerCase().includes(w)));
+ const available=records.filter(r=>view!=='timeline'||r.key);
+ const matches=available.filter(r=>words.every(w=>[r.title,r.date,r.type,r.ref,r.event,r.quote,r.note].join(' ').toLowerCase().includes(w)));
+ if(selected&&!matches.includes(selected)){
+  selected=null;
+  get('source').replaceChildren(el('h3','Source record'),el('p',matches.length?'Choose a matching record or timeline entry to review the supporting passage.':'No matching records. Change or clear the search to review a source.'));
+ }
  get('heading').textContent=view==='records'?'Records':'Timeline';
- get('count').textContent=matches.length+' of '+records.length+' shown';
+ get('count').textContent=matches.length+' of '+available.length+(view==='timeline'?' timeline events shown':' records shown');
  get('results').replaceChildren();
  if(!matches.length)get('results').append(el('p','No matching records.'));
  for(const r of matches){
@@ -66,8 +71,15 @@ function showSource(r){
   player.controls=true;player.preload='metadata';player.src=demoAudio;
   player.setAttribute('aria-label','Simulated Northline dispatch callback');
   const jump=el('button','Play cited segment');
-  jump.onclick=()=>{player.currentTime=r.start;player.play().catch(()=>{});};
-  get('source').append(player,jump);
+  const playbackStatus=el('p','');
+  playbackStatus.setAttribute('role','status');
+  jump.onclick=()=>{
+   player.currentTime=r.start;
+   player.play().then(()=>{playbackStatus.textContent='Playing simulated recording.';}).catch(()=>{playbackStatus.textContent='Playback could not start. Try the audio player controls.';});
+  };
+  player.addEventListener('ended',()=>{playbackStatus.textContent='Simulated recording finished.';});
+  player.addEventListener('pause',()=>{if(!player.ended)playbackStatus.textContent='Simulated recording paused.';});
+  get('source').append(player,jump,playbackStatus);
  }
 }
 for(const id of ['records','timeline'])get(id).onclick=()=>{view=id;for(const other of ['records','timeline'])get(other).setAttribute('aria-pressed',String(id===other));render();};
