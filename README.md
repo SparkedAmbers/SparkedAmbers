@@ -12,6 +12,8 @@ My research direction is to investigate how individually owned computing infrast
 
 ### RecordStrand
 
+[**Launch interactive RecordStrand demo**](https://sparkedambers.github.io/SparkedAmbers/RecordStrand_Demo%284%29.html) — browser-based demonstration using fictional records and simulated audio; no installation required.
+
 ![RecordStrand matter organization](recordstrand_02_matter_added%282%29.png)
 
 *Working local-first research workspace demonstrating matter organization using fictional records.* [Project showcase](projects/recordstrand.md)
