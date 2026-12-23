@@ -8,6 +8,26 @@ I develop practical software for information management, education and digital a
 
 My research direction is to investigate how individually owned computing infrastructure can support local inference, private retrieval, tool-using agents and interoperable applications. I aim to evaluate retrieval accuracy, resource use, reliability and practical hardware requirements, and document reproducible configurations. Completing RecordStrand and evaluating local-model integration are central research objectives.
 
+## Project demonstrations
+
+### RecordStrand
+
+![RecordStrand matter organization](recordstrand_02_matter_added%282%29.png)
+
+*Working local-first research workspace demonstrating matter organization using fictional records.* [Project showcase](projects/recordstrand.md)
+
+### Code Quest
+
+![Code Quest start screen](public_mustard_site_03_code_quest_start%282%29.jpg)
+
+*Programming education application from the Mustard Seed Creativity collection.* [Explore the games](https://mustardseedandvine.statichost.page/learning-garden/games/)
+
+### Local Catalog
+
+![Local Catalog search results](local_catalog_01_search_two_matches%282%29.png)
+
+*Read-only SQLite inventory browser demonstrating search using synthetic test data.*
+
 ## Featured projects
 
 ### RecordStrand — local-first information management
@@ -17,6 +37,8 @@ A Python/SQLite single-user workspace with a loopback browser interface, source 
 **Status:** working prototype. December 18 development review recorded 54 passing tests and a browser smoke test with optional dependencies, and 41 passing tests on a scratch copy of 0.7 using a synthetic acquisition manifest.
 
 ### Evidence MCP and read-only bridge
+
+[Project showcase](projects/evidence-mcp.md)
 
 An original 21-tool MCP implementation and a separate 42-tool review package for source search, citation resolution, hash comparison and coverage reporting. Historical R3.1 evaluation recorded 89 store-location checks and 15 failure-injection checks. The bridge excludes write actions; the underlying evidence server can create derived outputs. Cloud-connected clients may receive tool responses.
 
