@@ -6,7 +6,9 @@ A deployed catalog of 34 browser-based educational games developed through AI-as
 
 Robot Lab, Launch Lab, Market Day, Westward Wagon and Code Quest explore programming, science, mathematics and practical learning.
 
-![Code Quest](../public_mustard_site_03_code_quest_start%282%29.jpg)
+![Code Quest start screen with avatar choices and a first-name field for adding a coder](../public_mustard_site_03_code_quest_start%282%29.jpg)
+
+The screenshot shows the initial coder-selection screen, before a profile has been added. [Open the full-size screenshot](../public_mustard_site_03_code_quest_start%282%29.jpg).
 
 [Play the educational games](https://mustardseedandvine.statichost.page/learning-garden/games/)
 
