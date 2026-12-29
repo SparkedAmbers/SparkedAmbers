@@ -16,8 +16,14 @@ A Python/SQLite single-user workspace with a loopback browser interface, source 
 
 **Status:** working prototype. December 18 development review recorded 54 passing tests and a browser smoke test with optional dependencies, and 41 passing tests on a scratch copy of 0.7 after supplying a synthetic acquisition manifest. Windows installation and real-world retrieval quality remain unverified.
 
+## December 27–28 provenance milestone
+
+A candidate correction was evaluated in a disposable application copy to carry acquisition origins through transcript and clip relationships. The documented review reproduced the expected inherited origins, preserved previously linked origins, checked matter boundaries and export behavior, and confirmed that retracted material remained unavailable for playback while retaining its historical provenance.
+
+The installed-code and staged regression suites passed in the documented Linux review with a compatible MCP dependency. Live application code and original records were unchanged during this validation. A separate Phase 3D MCP compatibility revision was subsequently prepared for isolated review.
+
 ## Next development objectives
 
-Evaluate retrieval accuracy and local model integration; improve installation reproducibility.
+Complete the staged provenance and MCP compatibility review, evaluate retrieval accuracy and local model integration, and improve installation reproducibility.
 
 Development results are documented AI-assisted evaluations, not independent peer review. Confidential source data and proprietary code are excluded.
