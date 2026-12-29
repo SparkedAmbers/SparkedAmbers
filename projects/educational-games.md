@@ -18,4 +18,8 @@ Designed for offline-capable learning and browser-local progress. Browser speech
 
 This work is associated with the Learning Garden ministry and demonstrates my development contributions without claiming personal ownership of ministry assets.
 
+## Continuing education
+
+December 28 learning added Google for Education course badges in Gemini, interactive assessments, reading support, adapting materials and lesson design. [View the courses and issuer records](learning-and-credentials.md). Applying this learning to future Learning Garden resources is an ongoing development objective.
+
 [Return to portfolio](../README.md)
