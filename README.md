@@ -4,6 +4,14 @@
 
 I develop practical software for information management, education and digital autonomy. I define problems, requirements, privacy boundaries and evaluation criteria, and use AI coding assistants to implement, iterate and test solutions. My portfolio includes working prototypes, deployed educational resources and experimental integrations.
 
+## Recent work — December 28, 2026
+
+- **[12 Google for Education course badges](projects/learning-and-credentials.md):** Gemini, research synthesis, source evaluation, lesson design and interactive assessment.
+- **[Sovereign AI Workbench v0.1](projects/sovereign-ai-workbench.md):** packaged local research notebook with project records, model adapters and controlled requests.
+- **[Hardware and Model Advisor v0.1](projects/hardware-model-advisor.md):** packaged local memory-fit and computer-comparison prototype.
+- **[Portable inference, agent and verification tools](projects/sovereign-ai-tools.md):** packaged Inference Bridge, Agent/MCP Toolkit and read-only ZIP verifier.
+- **[RecordStrand provenance development](projects/recordstrand.md):** isolated validation of inherited source origins and export behavior, followed by an MCP compatibility revision prepared for review.
+
 ## Sovereign AI Commons
 
 [**Explore the research agenda**](projects/sovereign-ai-commons.md)
@@ -33,6 +41,24 @@ My research direction is to investigate how individually owned computing infrast
 *Read-only SQLite inventory browser demonstrating search using synthetic test data.* [Open the full-size screenshot](local_catalog_01_search_two_matches%282%29.png).
 
 ## Featured projects
+
+### Sovereign AI Workbench — local research notebook
+
+[Project showcase](projects/sovereign-ai-workbench.md)
+
+A Python/SQLite prototype for projects, research notes and model conversations, with Markdown/JSON exports, a synthetic demo and optional Ollama/OpenAI-compatible adapters. Inference requests require review and authorization; external requests have an additional session enablement step. Four documented Linux tests passed and were reproduced in a separate isolated rehearsal.
+
+### Sovereign AI Hardware and Model Advisor — local AI planning
+
+[Project showcase](projects/hardware-model-advisor.md)
+
+A local prototype for hardware inspection, manual profiles, model-memory estimates and computer comparisons. It separates synthetic examples and calculated estimates from user-recorded measurements. The package records 52 passing Linux tests.
+
+### Sovereign AI portable tools
+
+[Project showcase](projects/sovereign-ai-tools.md)
+
+Standalone Inference Bridge and Agent/MCP Toolkit prototypes provide common model interfaces, controlled external requests, portable agent definitions and local tool workflows. Recorded Linux evaluations include 62 bridge tests and 31 toolkit tests using mock providers and synthetic data. A separate read-only Package Verifier passed 10 synthetic regression tests.
 
 ### RecordStrand — local-first information management
 
@@ -71,9 +97,13 @@ Searchable SQLite inventory of exported file listings, without modifying the und
 | [Family Rights Ledger](projects/family-rights-ledger.md) | Public-interest educational website with structured jurisdiction pages, static-site development and accessible research resources. |
 | Live Audio Room | Experimental audio communication and recovery test bench. |
 
+## Continuing education
+
+[Course badges and issuer verification](projects/learning-and-credentials.md) — 12 Google for Education badges issued December 28, 2026, supporting research and educational software development.
+
 ## Research and evaluation practices
 
-I use synthetic fixtures for public demonstrations, staged copies for testing, explicit source provenance and cross-model AI-assisted review. I distinguish implemented features from proposed research and document failed checks and limitations. Reported test results reflect documented development checks using Python 3.13 and Node 22.
+I use synthetic fixtures for public demonstrations, staged copies for testing, explicit source provenance and cross-model AI-assisted review. I distinguish implemented features from proposed research and document failed checks and limitations. Historical project reviews used Python 3.13 and Node 22; newer milestones identify their own documented test scope.
 
 ## Guiding principles
 
