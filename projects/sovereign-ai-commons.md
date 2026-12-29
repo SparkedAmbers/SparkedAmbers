@@ -8,9 +8,20 @@ How can individually owned computing infrastructure support practical AI-assiste
 
 - [RecordStrand](recordstrand.md): local-first information management and source-linked retrieval.
 - [Evidence MCP](evidence-mcp.md): structured tool access and read-only bridge experiments.
-- Browser-based educational software and local inventory search prototypes.
+- [Sovereign AI Workbench v0.1](sovereign-ai-workbench.md): packaged local research notebook with model adapters, request review and exports.
+- [Hardware and Model Advisor v0.1](hardware-model-advisor.md): packaged memory-fit estimator and computer-comparison prototype.
+- [Portable inference, agent and verification tools](sovereign-ai-tools.md): standalone components for model interfaces, local tool workflows and archive integrity checks.
+- [Browser-based educational software](educational-games.md), [local inventory search](local-catalog.md) and [continuing education](learning-and-credentials.md).
 
 [Explore the interactive RecordStrand demonstration](https://sparkedambers.github.io/SparkedAmbers/RecordStrand_Demo%284%29.html).
+
+## Recent development — December 28, 2026
+
+Four packaged v0.1 components now provide concrete starting points: the Workbench, Hardware Advisor, Universal Inference Bridge and Portable Agent/MCP Toolkit. Their recorded Linux evaluations used synthetic data and mock providers. Separate integration interfaces describe how the components could work together.
+
+A read-only Package Verifier supports repeatable archive inventory and integrity checks. Its development review checked all four component archives and reproduced the Workbench's four tests in an isolated Linux rehearsal.
+
+Isolated NVIDIA NIM and Kaggle smoke-test starter packages have also been prepared for synthetic-only experiments. These are research setup artifacts; comparative inference and GPU benchmark results are future outputs.
 
 ## Proposed research questions
 
