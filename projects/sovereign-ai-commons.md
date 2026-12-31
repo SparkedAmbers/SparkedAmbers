@@ -2,7 +2,7 @@
 
 **Founded by Amber Vanlangen (SparkedAmbers)**
 
-[**Official website — sovereignaicommons.org**](https://sovereignaicommons.org) (registered; DNS activation pending) · [Current live website](https://sovereign-ai-commons.pages.dev/)
+[**Official website — sovereignaicommons.org**](https://sovereignaicommons.org)
 
 ## Research direction
 
@@ -29,7 +29,7 @@ Isolated NVIDIA NIM and Kaggle smoke-test starter packages have also been prepar
 
 ## Public website launch — December 30, 2026
 
-The responsive Sovereign AI Commons website v0.1 was published on Cloudflare Pages and verified accessible. It presents the four core prototypes, their documented development milestones, privacy and authorization principles, next development priorities, and links to the public portfolio. The custom .org domain has been registered and is awaiting DNS activation. The live Pages address remains available during the transition.
+The responsive Sovereign AI Commons website v0.1 was published on Cloudflare Pages and verified accessible. It presents the four core prototypes, their documented development milestones, privacy and authorization principles, next development priorities, and links to the public portfolio. The official project domain is sovereignaicommons.org.
 
 The website is a public showcase of prototype work, not a hosted inference product or a claim of production readiness, commercial adoption or independent certification.
 
