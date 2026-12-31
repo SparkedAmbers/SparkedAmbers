@@ -1,11 +1,12 @@
 # Amber Vanlangen | SparkedAmbers
 
-**Independent AI-assisted software developer · Local-first technology researcher · Educational technology creator**
+**Founder, Sovereign AI Commons · Independent AI-assisted software developer · Local-first technology researcher · Educational technology creator**
 
 I develop practical software for information management, education and digital autonomy. I define problems, requirements, privacy boundaries and evaluation criteria, and use AI coding assistants to implement, iterate and test solutions. My portfolio includes working prototypes, deployed educational resources and experimental integrations.
 
-## Recent work — December 28, 2026
+## Recent work — December 30, 2026
 
+- **[Sovereign AI Commons website v0.1](https://sovereign-ai-commons.pages.dev/):** launched a responsive public project showcase with the four core AI prototypes, documented development milestones, research priorities and portfolio links. The permanent domain, [sovereignaicommons.org](https://sovereignaicommons.org), is registered and undergoing DNS activation.
 - **[12 Google for Education course badges](projects/learning-and-credentials.md):** Gemini, research synthesis, source evaluation, lesson design and interactive assessment.
 - **[Sovereign AI Workbench v0.1](projects/sovereign-ai-workbench.md):** packaged local research notebook with project records, model adapters and controlled requests.
 - **[Hardware and Model Advisor v0.1](projects/hardware-model-advisor.md):** packaged local memory-fit and computer-comparison prototype.
@@ -14,7 +15,9 @@ I develop practical software for information management, education and digital a
 
 ## Sovereign AI Commons
 
-[**Explore the research agenda**](projects/sovereign-ai-commons.md)
+[**Sovereign AI Commons website**](https://sovereignaicommons.org) · [Current live site](https://sovereign-ai-commons.pages.dev/) · [Research agenda and project details](projects/sovereign-ai-commons.md)
+
+Sovereign AI Commons is my independent, early-stage initiative for practical, affordable, user-governed AI. Its public website brings together the local research workspace, hardware and model planning, portable inference, and scoped agent/MCP tooling. The permanent domain is awaiting DNS activation; the Pages address remains available in the meantime.
 
 My research direction is to investigate how individually owned computing infrastructure can support local inference, private retrieval, tool-using agents and interoperable applications. I aim to evaluate retrieval accuracy, resource use, reliability and practical hardware requirements, and document reproducible configurations. Completing RecordStrand and evaluating local-model integration are central research objectives.
 
