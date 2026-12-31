@@ -1,5 +1,9 @@
 # Sovereign AI Commons — Access Without Dependency
 
+**Founded by Amber Vanlangen (SparkedAmbers)**
+
+[**Official website — sovereignaicommons.org**](https://sovereignaicommons.org) (registered; DNS activation pending) · [Current live website](https://sovereign-ai-commons.pages.dev/)
+
 ## Research direction
 
 How can individually owned computing infrastructure support practical AI-assisted work without requiring continuous dependence on centralized services? This proposed research examines local inference, private retrieval, tool-using agents and interoperable applications, with particular attention to affordability and maintainability.
@@ -23,6 +27,12 @@ A read-only Package Verifier supports repeatable archive inventory and integrity
 
 Isolated NVIDIA NIM and Kaggle smoke-test starter packages have also been prepared for synthetic-only experiments. These are research setup artifacts; comparative inference and GPU benchmark results are future outputs.
 
+## Public website launch — December 30, 2026
+
+The responsive Sovereign AI Commons website v0.1 was published on Cloudflare Pages and verified accessible. It presents the four core prototypes, their documented development milestones, privacy and authorization principles, next development priorities, and links to the public portfolio. The custom .org domain has been registered and is awaiting DNS activation. The live Pages address remains available during the transition.
+
+The website is a public showcase of prototype work, not a hosted inference product or a claim of production readiness, commercial adoption or independent certification.
+
 ## Proposed research questions
 
 - What hardware and model configurations provide useful performance at different resource levels?
@@ -40,6 +50,6 @@ Reproducible benchmarks, practical configuration guides, selected experimental i
 
 ## Current status
 
-This is a proposed independent research program, not an established funded laboratory. Existing prototypes provide starting points; sustained comparative local-model evaluation and high-performance computing infrastructure remain future work. Public outputs will exclude confidential records and respect existing project ownership and licensing.
+Sovereign AI Commons is an early-stage independent technology and research initiative, not an established funded laboratory. Existing prototypes provide starting points; sustained comparative local-model evaluation and high-performance computing infrastructure remain future work. Public outputs will exclude confidential records and respect existing project ownership and licensing.
 
 [Return to portfolio](../README.md)
