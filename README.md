@@ -4,6 +4,10 @@
 
 I develop practical software for information management, education and digital autonomy. I define problems, requirements, privacy boundaries and evaluation criteria, and use AI coding assistants to implement, iterate and test solutions. My portfolio includes working prototypes, deployed educational resources and experimental integrations.
 
+## Recent work — January 1, 2027
+
+- **[Sovereign AI Commons website v0.2](https://sovereignaicommons.org):** added four interactive browser demonstrations using synthetic data, project documentation, a development changelog, privacy and independence information, business contact, and home-screen web app installation support.
+
 ## Recent work — December 30, 2026
 
 - **[Sovereign AI Commons website v0.1](https://sovereignaicommons.org):** launched a responsive public project showcase with the four core AI prototypes, documented development milestones, research priorities and portfolio links.
@@ -15,7 +19,7 @@ I develop practical software for information management, education and digital a
 
 ## Sovereign AI Commons
 
-[**Sovereign AI Commons website**](https://sovereignaicommons.org) · [Research agenda and project details](projects/sovereign-ai-commons.md)
+[**Sovereign AI Commons website**](https://sovereignaicommons.org) · [Research agenda and project details](projects/sovereign-ai-commons.md) · [info@sovereignaicommons.org](mailto:info@sovereignaicommons.org)
 
 Sovereign AI Commons is my independent, early-stage initiative for practical, affordable, user-governed AI. Its public website brings together the local research workspace, hardware and model planning, portable inference, and scoped agent/MCP tooling.
 
